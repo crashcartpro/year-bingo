@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<!--
+  Blank year bingo template.
+  To start a new year:
+    1. Copy this file to bingoYYYY.html
+    2. Replace every YYYY with the year (title, meta tags, header, info card)
+    3. Put an emoji in each square, and fill in the matching modal below
+    4. When a goal is done: add "done" to the square's class, and
+       uncomment the <hr /> + completion block in its modal
+-->
+<html>
+  <head>
+    <!-- Primary Meta Tags -->
+    <title>Theath Bingo YYYY</title>
+    <meta charset="utf-8" />
+    <meta name="title" content="Theath Bingo YYYY" />
+    <meta
+      name="description"
+      content="A cute little bingo board for things I think would be awesome to accomplish this year!"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://taoexmachina.com/year-bingo/bingoYYYY.html" />
+    <meta property="og:title" content="Theath Bingo YYYY" />
+    <meta
+      property="og:description"
+      content="A cute little bingo board for things I think would be awesome to accomplish this year!"
+    />
+    <meta
+      property="og:image"
+      content="https://taoexmachina.com/year-bingo/preview.png"
+    />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://taoexmachina.com/year-bingo/bingoYYYY.html"
+    />
+    <meta property="twitter:title" content="Theath Bingo YYYY" />
+    <meta
+      property="twitter:description"
+      content="A cute little bingo board for things I think would be awesome to accomplish this year!"
+    />
+    <meta
+      property="twitter:image"
+      content="https://taoexmachina.com/year-bingo/preview.png"
+    />
+    <!-- Meta Tags Generated with https://metatags.io -->
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="bingo.css" />
+  </head>
+  <body>
+<main>
+  <h1 class="header">
+    <span>Theath Bingo YYYY</span><a href="#infomodal" class="info">ℹ️</a>
+  </h1>
+  <section class="bingo-board">
+    <a href="#modal1" class="bingo-button" id="square1"></a>
+    <a href="#modal2" class="bingo-button" id="square2"></a>
+    <a href="#modal3" class="bingo-button" id="square3"></a>
+    <a href="#modal4" class="bingo-button" id="square4"></a>
+    <a href="#modal5" class="bingo-button" id="square5"></a>
+
+    <a href="#modal6" class="bingo-button" id="square6"></a>
+    <a href="#modal7" class="bingo-button" id="square7"></a>
+    <a href="#modal8" class="bingo-button" id="square8"></a>
+    <a href="#modal9" class="bingo-button" id="square9"></a>
+    <a href="#modal10" class="bingo-button" id="square10"></a>
+
+    <a href="#modal11" class="bingo-button" id="square11"></a>
+    <a href="#modal12" class="bingo-button" id="square12"></a>
+    <a href="#modal13" class="bingo-button" id="square13">🗓️</a>
+    <a href="#modal14" class="bingo-button" id="square14"></a>
+    <a href="#modal15" class="bingo-button" id="square15"></a>
+
+    <a href="#modal16" class="bingo-button" id="square16"></a>
+    <a href="#modal17" class="bingo-button" id="square17"></a>
+    <a href="#modal18" class="bingo-button" id="square18"></a>
+    <a href="#modal19" class="bingo-button" id="square19"></a>
+    <a href="#modal20" class="bingo-button" id="square20"></a>
+
+    <a href="#modal21" class="bingo-button" id="square21"></a>
+    <a href="#modal22" class="bingo-button" id="square22"></a>
+    <a href="#modal23" class="bingo-button" id="square23"></a>
+    <a href="#modal24" class="bingo-button" id="square24"></a>
+    <a href="#modal25" class="bingo-button" id="square25"></a>
+  </section>
+  <!-- Optional: goals that happened but weren't on the board.
+  <h2 class="header2">
+    <span>Things I didn't think to put on the bingo board</span>
+  </h2>
+  <section class="extra-board">
+    <a href="#modal26" class="bingo-button done" id="square26"></a>
+  </section>
+  -->
+</main>
+<div id="infomodal" class="overlay">
+  <div class="card">
+    <h2>😱 What's all this?</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      <b>Instead of making a New Year's resolution</b>, I'm making a bingo card
+      of things I want to do in <b>YYYY</b>. Some of these goals are lofty, some
+      are silly or "trivial", and some just aren't fully in my control.
+      <br />
+      <br />
+      A <b>successful result 🎉</b> for me is that I can look back at the end of
+      the year and celebrate the things I did do, but not feel guilty about the
+      things that didn't happen.
+    </div>
+    <hr />
+    <div class="content">
+      🔎 <b><i>Something fun to note about this page:</i></b> there is zero
+      javascript! The bingo card is made with CSS grid, and the modal card takes
+      advantage of the <code>:target</code> CSS pseudo-class. This also means
+      that you can link directly to this info card or to a specific square on
+      the bingo card, like <a href="#modal13">this</a>!
+    </div>
+    <br />
+    <small>
+      🙏 JS-free modal adapted from
+      <a href="https://codepen.io/sahil4test/pen/xERYvX">@sahil4test</a>
+    </small>
+    <br />
+    <small>
+      🐙 Source code available
+      <a href="https://github.com/tylercrumpton/crump-bingo">on GitHub</a>
+      <br />
+      (or you can right-click and view-source!)
+    </small>
+    <br />
+    <br />
+    <small class="footer">
+      Made with ❤️ by&nbsp;<a href="https://crump.space">Tyler Crumpton</a>
+    </small>
+  </div>
+</div>
+
+<div id="modal1" class="overlay">
+  <div class="card">
+    <h2>Goal 1</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal2" class="overlay">
+  <div class="card">
+    <h2>Goal 2</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal3" class="overlay">
+  <div class="card">
+    <h2>Goal 3</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal4" class="overlay">
+  <div class="card">
+    <h2>Goal 4</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal5" class="overlay">
+  <div class="card">
+    <h2>Goal 5</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal6" class="overlay">
+  <div class="card">
+    <h2>Goal 6</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal7" class="overlay">
+  <div class="card">
+    <h2>Goal 7</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal8" class="overlay">
+  <div class="card">
+    <h2>Goal 8</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal9" class="overlay">
+  <div class="card">
+    <h2>Goal 9</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal10" class="overlay">
+  <div class="card">
+    <h2>Goal 10</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal11" class="overlay">
+  <div class="card">
+    <h2>Goal 11</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal12" class="overlay">
+  <div class="card">
+    <h2>Goal 12</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal13" class="overlay">
+  <div class="card">
+    <h2>🗓️ FREE: YYYY Bingo</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      This one is a bit of a freebie, since this space will be completed as long
+      as I made this bingo board 😅
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+    </div> -->
+  </div>
+</div>
+
+<div id="modal14" class="overlay">
+  <div class="card">
+    <h2>Goal 14</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal15" class="overlay">
+  <div class="card">
+    <h2>Goal 15</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal16" class="overlay">
+  <div class="card">
+    <h2>Goal 16</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal17" class="overlay">
+  <div class="card">
+    <h2>Goal 17</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal18" class="overlay">
+  <div class="card">
+    <h2>Goal 18</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal19" class="overlay">
+  <div class="card">
+    <h2>Goal 19</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal20" class="overlay">
+  <div class="card">
+    <h2>Goal 20</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal21" class="overlay">
+  <div class="card">
+    <h2>Goal 21</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal22" class="overlay">
+  <div class="card">
+    <h2>Goal 22</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal23" class="overlay">
+  <div class="card">
+    <h2>Goal 23</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal24" class="overlay">
+  <div class="card">
+    <h2>Goal 24</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+
+<div id="modal25" class="overlay">
+  <div class="card">
+    <h2>Goal 25</h2>
+    <a class="close" href="#">❌</a>
+    <div class="content">
+      Why I want to do this.
+    </div>
+    <!-- <hr />
+    <div class="content">
+      ✅ <b>date</b> - some extra info
+      <br /><br />
+      <img src="" alt="" width="100%" />
+    </div> -->
+  </div>
+</div>
+  </body>
+</html>
