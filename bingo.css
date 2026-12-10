@@ -3,12 +3,42 @@ body {
   font-family: "Lucida Grande", Verdana, Arial, Helvetica, sans-serif;
   margin: 0;
 }
+/* Year links pinned to the top; scrolls sideways once there are too many */
+.year-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 16px;
+  padding: 8px 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: thin;
+  scrollbar-color: #444 #121212;
+  background-color: #121212;
+  font-size: 14px;
+}
+.year-nav a {
+  color: #777;
+  text-decoration: none;
+}
+.year-nav a:hover {
+  color: #eee;
+}
+.year-nav a[aria-current="page"] {
+  color: #eee;
+  font-weight: bold;
+}
+
 main {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 100vh;
+  min-height: 100vh;
+  padding: 36px 0 16px; /* top padding clears the year-nav */
+  box-sizing: border-box;
 }
 
 .header {
